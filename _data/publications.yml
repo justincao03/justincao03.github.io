@@ -1,5 +1,13 @@
 main:
 
+  - title: "AEGIS: From Clues to Verdicts — Graph-Guided Deep Vulnerability Reasoning via Dialectics and Meta-Auditing"
+    authors: Sen Fang, Weiyuan Ding, <strong>Zhezhen Cao</strong>, Zhou Yang, Bowen Xu
+    conference_short: arXiv
+    conference: arXiv preprint arXiv:2603.20637, 2026.
+    pdf: https://arxiv.org/pdf/2603.20637
+    page: https://arxiv.org/abs/2603.20637
+    bibtex: https://arxiv.org/bibtex/2603.20637
+
   - title: "Can LLMs Implicitly Learn Numeric Parameter Constraints in Data Science APIs?"
     authors: Yinlin Deng, Chunqiu Steven Xia, <strong>Zhezhen Cao</strong>, Meiziniu Li, Lingming Zhang
     conference_short: NeurIPS

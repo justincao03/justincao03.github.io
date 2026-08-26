@@ -1,17 +1,9 @@
 main:
 
-  - title: "Placeholder Paper Title One: Replace This Entry"
-    authors: <strong>Justin Cao</strong>, Coauthor A, Coauthor B
-    conference_short: CONF
-    conference: Name of the Conference <strong>(CONF)</strong>, 2026.
-    pdf: https://example.com/paper.pdf
-    code: https://github.com/justincao03
-    page: https://example.com/project
-    bibtex: https://example.com/paper.txt
-    notes: Oral Presentation
-
-  - title: Placeholder Paper Title Two
-    authors: Coauthor A, <strong>Justin Cao</strong>, Coauthor B
-    conference_short: JRNL
-    conference: Name of the Journal <strong>(JRNL)</strong>, 2025.
-    pdf: https://example.com/paper2.pdf
+  - title: "Can LLMs Implicitly Learn Numeric Parameter Constraints in Data Science APIs?"
+    authors: Yinlin Deng, Chunqiu Steven Xia, <strong>Zhezhen Cao</strong>, Meiziniu Li, Lingming Zhang
+    conference_short: NeurIPS
+    conference: Advances in Neural Information Processing Systems <strong>(NeurIPS)</strong>, 2024.
+    pdf: https://proceedings.neurips.cc/paper_files/paper/2024/file/617ffb01ea5b57769b0d63d5e9fefd3f-Paper-Conference.pdf
+    page: https://neurips.cc/virtual/2024/poster/95578
+    bibtex: https://proceedings.neurips.cc/paper_files/paper/2024/file/617ffb01ea5b57769b0d63d5e9fefd3f-Bibtex-Conference.bib

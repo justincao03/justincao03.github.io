@@ -5,10 +5,11 @@ layout: homepage
 ## About Me
 
 I am a Ph.D. student in Computer Science at North Carolina State University, advised by
-[Bowen Xu](https://www.bowenxu.me/). Before joining NC State I received my B.S. in Computer Science
-from the Southern University of Science and Technology (SUSTech), where I worked with
-[Yepang Liu](https://yepangliu.github.io/), and spent a summer at the University of Illinois
-Urbana-Champaign as a research intern with [Lingming Zhang](https://lingming.cs.illinois.edu/).
+[Bowen Xu](https://www.bowenxu.me/). Before joining NC State I received my B.Eng. in Computer
+Science and Technology from the Southern University of Science and Technology (SUSTech), where
+I worked with [Yepang Liu](https://yepangliu.github.io/). From March to July 2024, I was a
+research intern at the University of Illinois Urbana-Champaign, supervised by
+[Lingming Zhang](https://lingming.cs.illinois.edu/), where I worked on software testing and fuzzing.
 
 My research is in software engineering, centered on making large language models reason reliably
 about code. I have studied what LLMs actually learn about implicit API constraints, built

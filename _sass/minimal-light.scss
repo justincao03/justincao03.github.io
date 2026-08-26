@@ -601,12 +601,9 @@ footer {
   pointer-events: none;
 }
 
-/* Education entries: degree on the left, dates flush right and aligned. */
-.edu-item {
-  margin: 0 0 1.2em;
-}
-
-.edu-head {
+/* Shared entry row: label on the left, date flush right and aligned.
+   Used by Education, Honors & Awards, and Teaching & Service. */
+.entry-head {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -614,23 +611,26 @@ footer {
   margin-bottom: 0.15em;
 }
 
-/* The degree is the entry's heading, so it outranks the bold detail lines below. */
-.edu-head strong {
-  font-size: 115%;
-}
-
-.edu-date {
+.entry-date {
   white-space: nowrap;
   font-size: 88%;
   color: #6b6b6b;
 }
 
+/* A multi-line entry (Education): its first line is the entry's heading. */
+.entry-item { margin: 0 0 1.2em; }
+.entry-item .entry-head strong { font-size: 115%; }
+
+/* A run of single-line rows (Honors, Teaching & Service): tighter. */
+.entry-list { margin: 0 0 1.2em; }
+.entry-list .entry-head { margin-bottom: 0.45em; }
+
 @media (prefers-color-scheme: dark) {
-  .edu-date { color: #a8a9ad; }
+  .entry-date { color: #a8a9ad; }
 }
 
-/* Too narrow to sit side by side: stack the date under the degree. */
+/* Too narrow to sit side by side: stack the date under the label. */
 @media print, screen and (max-width: 480px) {
-  .edu-head { display: block; }
-  .edu-date { display: block; }
+  .entry-head { display: block; }
+  .entry-date { display: block; }
 }

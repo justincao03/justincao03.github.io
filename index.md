@@ -23,7 +23,7 @@ I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder �
 
 ## News
 
-- **[May 2026]** Our paper [AEGIS](https://arxiv.org/abs/2603.20637), on graph-guided reasoning for vulnerability detection, is out on arXiv.
+- **[Mar. 2026]** Our paper [AEGIS](https://arxiv.org/abs/2603.20637), on graph-guided reasoning for vulnerability detection, is out on arXiv.
 - **[Aug. 2025]** Joined North Carolina State University as a Ph.D. student, advised by [Bowen Xu](https://www.bowenxu.me/).
 - **[Jun. 2025]** Received my B.Eng. in Computer Science and Technology from Southern University of Science and Technology.
 
@@ -32,17 +32,18 @@ I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder �
 ## Honors & Awards
 
 <div class="entry-list">
-  <div class="entry-head"><span>Gold Medal, ICPC Asia Regional &amp; East Continent Final Contests</span><span class="entry-date">2021 – 2022</span></div>
-  <div class="entry-head"><span>Gold Medal, China Collegiate Programming Contest (CCPC)</span><span class="entry-date">2021 – 2022</span></div>
+  <div class="entry-head"><span>Gold Medal, ICPC Asia East Continent Final Contest</span><span class="entry-date">2022</span></div>
+  <div class="entry-head"><span>Gold Medal &times;4, ICPC Asia Regional Contests</span><span class="entry-date">2021 – 2022</span></div>
   <div class="entry-head"><span>Silver Medal, National Olympiad in Informatics (NOI)</span><span class="entry-date">2020</span></div>
 </div>
 
 ## Teaching & Service
 
 <div class="entry-list">
+  <div class="entry-head"><span>Teaching Assistant, NC State &mdash; CSC316, CSC326 (2 semesters)</span><span class="entry-date">2025 – 2026</span></div>
+  <div class="entry-head"><span>Teaching Assistant, SUSTech &mdash; CS110, CS203, CS208 (5 semesters)</span><span class="entry-date">2023 – 2025</span></div>
   <div class="entry-head"><span>Student Coach, SUSTech Competitive Programming Team</span><span class="entry-date">2024 – 2025</span></div>
   <div class="entry-head"><span>Captain, SUSTech Competitive Programming Team</span><span class="entry-date">2021 – 2022</span></div>
   <div class="entry-head"><span>Chief Referee &amp; Lead Organizer, 5th SUSTech Programming Contest</span><span class="entry-date">2023</span></div>
-  <div class="entry-head"><span>Teaching Assistant, NC State (CSC326) and SUSTech (CS110/203/208)</span><span class="entry-date">2023 – 2025</span></div>
 </div>
 

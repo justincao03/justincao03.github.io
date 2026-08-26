@@ -1,0 +1,35 @@
+# justincao03.github.io
+
+Personal homepage, built with [minimal-light](https://github.com/yaoyao-liu/minimal-light)
+(MIT) and served by GitHub Pages from the `main` branch.
+
+## Editing
+
+| File | Contents |
+| --- | --- |
+| `_config.yml` | name, position, affiliation, email, social links, SEO |
+| `index.md` | About Me / Research Interests / News |
+| `_data/publications.yml` | publication list |
+| `_includes/services.md` | reviewing and service record |
+| `assets/img/avatar.png` | profile picture (128x128) |
+| `assets/files/curriculum_vitae.pdf` | CV linked from the sidebar |
+
+## Local preview
+
+Ruby lives in the `jekyll` conda env (not on the system Ruby, which does not exist here):
+
+```bash
+./serve.sh          # http://localhost:4000, live-reloads on save
+```
+
+First-time setup on a new machine:
+
+```bash
+conda create -y -n jekyll -c conda-forge ruby=3.2 gcc_linux-64 gxx_linux-64 make
+conda activate jekyll
+bundle config set --local path vendor/bundle
+bundle install
+```
+
+`Gemfile` pins Jekyll 3.10 to match what GitHub Pages actually builds with, and adds
+`kramdown-parser-gfm`, which Pages bundles but a local Jekyll does not.

@@ -20,7 +20,12 @@ with a real URL to switch the icon back on.
 The Services section is written but left out of the page: there is nothing to list
 yet. To bring it back, add `{% include_relative _includes/services.md %}` to the end
 of `index.md`.
-| `assets/img/avatar.png` | profile picture (128x128) |
+| `assets/img/avatar.png` | profile picture (256x256, rendered as a circle) |
+
+There is no favicon: `favicon` / `favicon_dark` are commented out in `_config.yml`, so the
+layout emits no `<link rel="icon">` and browsers fall back to their own default tab icon.
+Uncomment those two keys (and add the 32x32 PNGs) to switch one back on.
+
 | `assets/files/curriculum_vitae.pdf` | CV linked from the sidebar |
 
 ## Local preview

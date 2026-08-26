@@ -8,12 +8,18 @@ I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder �
 
 ## Education
 
-- <span class="edu-head"><strong>Ph.D. in Computer Science</strong><span class="edu-date">Aug. 2025 – Present</span></span>
+<div class="edu-item">
+  <div class="edu-head"><strong>Ph.D. in Computer Science</strong><span class="edu-date">Aug. 2025 – Present</span></div>
   North Carolina State University, Raleigh, NC, USA
-  <br>Advisor: [Bowen Xu](https://www.bowenxu.me/)
-- <span class="edu-head"><strong>B.Eng. in Computer Science and Technology</strong><span class="edu-date">Sep. 2021 – Jun. 2025</span></span>
+  <br>Advisor: <a href="https://www.bowenxu.me/">Bowen Xu</a>
+</div>
+
+<div class="edu-item">
+  <div class="edu-head"><strong>B.Eng. in Computer Science and Technology</strong><span class="edu-date">Sep. 2021 – Jun. 2025</span></div>
   Southern University of Science and Technology (SUSTech), Shenzhen, China
-  <br>Advisor: [Yepang Liu](https://yepangliu.github.io/)
+  <br>Turing Class (Honors Program)
+  <br>Advisor: <a href="https://yepangliu.github.io/">Yepang Liu</a>
+</div>
 
 ## Research Interests
 

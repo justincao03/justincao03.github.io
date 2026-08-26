@@ -23,6 +23,8 @@ I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder â
 
 ## News
 
-- **[Aug. 2026]** Launched this personal homepage.
+- **[May 2026]** Our paper [AEGIS](https://arxiv.org/abs/2603.20637), on graph-guided reasoning for vulnerability detection, is out on arXiv.
+- **[Sep. 2025]** Joined North Carolina State University as a Ph.D. student, advised by [Bowen Xu](https://www.bowenxu.me/).
+- **[Jun. 2025]** Received my B.Eng. in Computer Science and Technology from Southern University of Science and Technology.
 
 {% include_relative _includes/publications.md %}

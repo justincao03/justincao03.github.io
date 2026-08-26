@@ -8,7 +8,6 @@ main:
     code: https://github.com/justincao03
     page: https://example.com/project
     bibtex: https://example.com/paper.txt
-    image: ./assets/img/teaser_example.png
     notes: Oral Presentation
 
   - title: Placeholder Paper Title Two
@@ -16,4 +15,3 @@ main:
     conference_short: JRNL
     conference: Name of the Journal <strong>(JRNL)</strong>, 2025.
     pdf: https://example.com/paper2.pdf
-    image: ./assets/img/teaser_example_2.png

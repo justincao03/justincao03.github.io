@@ -21,11 +21,6 @@ I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder â
   <br>Advisor: <a href="https://yepangliu.github.io/">Yepang Liu</a>
 </div>
 
-## Research Interests
-
-- **Topic One:** keyword, keyword, keyword
-- **Topic Two:** keyword, keyword, keyword
-
 ## News
 
 - **[Aug. 2026]** Launched this personal homepage.

@@ -38,17 +38,11 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography { list-style: none; padding: 0; margin-top: 0; }
 
-.publications ol.bibliography li { min-height: 110px; margin-bottom: 0.5rem; }
 
-.publications ol.bibliography li .abbr { height: 8rem; margin-bottom: 0.5rem; }
 
-.publications ol.bibliography li .abbr abbr { display: inline-block; background-color: var(--global-theme-color); padding-left: 1rem; padding-right: 1rem; position: absolute; top: 8px; left: 16px; }
 
-.publications ol.bibliography li .abbr abbr a { color: white; }
 
-.publications ol.bibliography li .abbr abbr a:hover { text-decoration: none; }
 
-.publications ol.bibliography li .abbr .award { color: var(--global-theme-color) !important; border: 1px solid var(--global-theme-color); }
 
 .publications ol.bibliography li .title { font-weight: bolder; }
 
@@ -79,4 +73,36 @@ blockquote { background: var(--global-bg-color); border-left: 2px solid var(--gl
 
 .publications ol.bibliography li div.abstract.hidden.open { border-color: var(--global-text-color); }
 
-.publications ol.bibliography li .teaser { border-radius: 8px; box-shadow: 3px 3px 6px #888; height: 123px; width: 270px; margin-top: 5px; margin-left: 5px; margin-bottom: 5px; object-fit: cover; }
+/* Publication entries: title on the left, venue badge flush right.
+   Mirrors the Education layout so both sections read as one system. */
+.publications .pub-item { margin-bottom: 1.6rem; }
+
+.publications .pub-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1.5em;
+    margin-bottom: 0.15em;
+}
+
+.publications .pub-title { font-weight: 500; font-size: 115%; }
+
+.publications .pub-head .badge {
+    background-color: var(--global-theme-color);
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.publications .links { margin-top: 0.3rem; }
+
+/* The theme's dark accent is too light behind white badge text (3.3:1);
+   this is the same hue, darkened until it clears WCAG AA. */
+@media (prefers-color-scheme: dark) {
+    .publications .pub-head .badge { background-color: #1B7098; }
+}
+
+/* Too narrow to sit side by side: drop the badge under the title. */
+@media print, screen and (max-width: 480px) {
+    .publications .pub-head { display: block; }
+    .publications .pub-head .badge { margin-top: 0.4em; }
+}

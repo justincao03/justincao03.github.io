@@ -11,6 +11,12 @@ keywords: Zhezhen Cao, Justin Cao, NC State University, personal homepage
 description: Personal homepage of Zhezhen (Justin) Cao, Ph.D. student at North Carolina State University.
 canonical: https://justincao03.github.io/
 
+# Absolute site URL, used by jekyll-sitemap to build sitemap.xml.
+url: https://justincao03.github.io
+
+plugins:
+  - jekyll-sitemap
+
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=ueDtFr8AAAAJ&hl=en

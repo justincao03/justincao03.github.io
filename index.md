@@ -4,7 +4,18 @@ layout: homepage
 
 ## About Me
 
-I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder — replace with your own bio.)*
+I am a Ph.D. student in Computer Science at North Carolina State University, advised by
+[Bowen Xu](https://www.bowenxu.me/). Before joining NC State I received my B.S. in Computer Science
+from the Southern University of Science and Technology (SUSTech), where I worked with
+[Yepang Liu](https://yepangliu.github.io/), and spent a summer at the University of Illinois
+Urbana-Champaign as a research intern with [Lingming Zhang](https://lingming.cs.illinois.edu/).
+
+My research is in software engineering, centered on making large language models reason reliably
+about code. I have studied what LLMs actually learn about implicit API constraints, built
+LLM-driven fuzzing frameworks, and now work on grounding LLM reasoning for vulnerability detection
+and self-evolving static analysis.
+
+I come to research from competitive programming, and still enjoy coaching and running contests.
 
 ## Education
 

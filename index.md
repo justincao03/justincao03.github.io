@@ -14,7 +14,8 @@ University of Illinois Urbana-Champaign, supervised by
 My research is in software engineering, particularly large language models for software
 engineering. I am currently working on software security, especially software vulnerability detection.
 
-I spent several years in competitive programming, as a contestant, organizer, and student coach.
+From high school through my undergraduate years, I was active in competitive programming as a
+contestant, organizer, and student coach.
 
 ## Education
 

@@ -40,8 +40,8 @@ I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder �
 ## Teaching & Service
 
 <div class="entry-list">
-  <div class="entry-head"><span>Teaching Assistant, NC State &mdash; CSC316, CSC326 (2 semesters)</span><span class="entry-date">2025 – 2026</span></div>
-  <div class="entry-head"><span>Teaching Assistant, SUSTech &mdash; CS110, CS203, CS208 (5 semesters)</span><span class="entry-date">2023 – 2025</span></div>
+  <div class="entry-head"><span>Teaching Assistant &times;2, NC State &mdash; CSC316, CSC326</span><span class="entry-date">2025 – 2026</span></div>
+  <div class="entry-head"><span>Teaching Assistant &times;5, SUSTech &mdash; CS110, CS203, CS208</span><span class="entry-date">2023 – 2025</span></div>
   <div class="entry-head"><span>Student Coach, SUSTech Competitive Programming Team</span><span class="entry-date">2024 – 2025</span></div>
   <div class="entry-head"><span>Captain, SUSTech Competitive Programming Team</span><span class="entry-date">2021 – 2022</span></div>
   <div class="entry-head"><span>Chief Referee &amp; Lead Organizer, 5th SUSTech Programming Contest</span><span class="entry-date">2023</span></div>

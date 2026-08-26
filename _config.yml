@@ -17,6 +17,14 @@ url: https://justincao03.github.io
 plugins:
   - jekyll-sitemap
 
+# The Search Console verification file must be served byte-for-byte, so it carries no
+# front matter; keep it out of the sitemap from here instead.
+defaults:
+  - scope:
+      path: "google0ec4170ddbeaa080.html"
+    values:
+      sitemap: false
+
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=ueDtFr8AAAAJ&hl=en

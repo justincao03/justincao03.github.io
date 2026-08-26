@@ -12,9 +12,9 @@ University of Illinois Urbana-Champaign, supervised by
 [Lingming Zhang](https://lingming.cs.illinois.edu/).
 
 My research is in software engineering, particularly large language models for software
-engineering. I am currently working on security, especially software vulnerability detection.
+engineering. I am currently working on software security, especially software vulnerability detection.
 
-I come to research from competitive programming, and still enjoy coaching and running contests.
+I spent several years in competitive programming, as a contestant, organizer, and student coach.
 
 ## Education
 

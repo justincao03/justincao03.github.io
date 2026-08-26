@@ -26,5 +26,3 @@ I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder â
 - **[Aug. 2026]** Launched this personal homepage.
 
 {% include_relative _includes/publications.md %}
-
-{% include_relative _includes/services.md %}

@@ -15,7 +15,11 @@ with a real URL to switch the icon back on.
 
 | `index.md` | About Me / Research Interests / News |
 | `_data/publications.yml` | publication list |
-| `_includes/services.md` | reviewing and service record |
+| `_includes/services.md` | reviewing and service record (currently not shown) |
+
+The Services section is written but left out of the page: there is nothing to list
+yet. To bring it back, add `{% include_relative _includes/services.md %}` to the end
+of `index.md`.
 | `assets/img/avatar.png` | profile picture (128x128) |
 | `assets/files/curriculum_vitae.pdf` | CV linked from the sidebar |
 

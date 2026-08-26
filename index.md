@@ -17,7 +17,7 @@ I am a Ph.D. student at [Your Affiliation](https://example.com). *(Placeholder â
 <div class="edu-item">
   <div class="edu-head"><strong>B.Eng. in Computer Science and Technology</strong><span class="edu-date">Sep. 2021 â€“ Jun. 2025</span></div>
   Southern University of Science and Technology (SUSTech), Shenzhen, China
-  <br>Turing Class (Honors Program)
+  <br><strong>Honored Turing Class</strong>
   <br>Advisor: <a href="https://yepangliu.github.io/">Yepang Liu</a>
 </div>
 

@@ -54,32 +54,32 @@
         <br>
         {% endif %}
         {% if site.email %}
-        <email>{{ site.email }}</email>
+        <email><a href="mailto:{{ site.email }}"><autocolor>{{ site.email }}</autocolor></a></email>
         {% endif %}
 
         <br>
         <br>
         <div class="social-icons">
         {% if site.google_scholar %}
-        <a style="margin: 0 5px 0 0" href="{{ site.google_scholar }}">
+        <a style="margin: 0 5px 0 0"{% unless site.google_scholar == "disabled" %} href="{{ site.google_scholar }}"{% endunless %}{% if site.google_scholar == "disabled" %} class="disabled"{% endif %}>
           <i class="ai ai-google-scholar" style="font-size:1.2rem"></i>
         </a>  
         {% endif %}
 
         {% if site.cv_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.cv_link }}">
+        <a style="margin: 0 5px 0 0"{% unless site.cv_link == "disabled" %} href="{{ site.cv_link }}"{% endunless %}{% if site.cv_link == "disabled" %} class="disabled"{% endif %}>
           <i class="ai ai-cv" style="font-size:1.3rem;"></i>
         </a>
         {% endif %}
 
         {% if site.github_link %}
-        <a style="margin: 0 5px 0 0" href="{{ site.github_link }}">
+        <a style="margin: 0 5px 0 0"{% unless site.github_link == "disabled" %} href="{{ site.github_link }}"{% endunless %}{% if site.github_link == "disabled" %} class="disabled"{% endif %}>
           <i class="fab fa-github"></i>
         </a>
         {% endif %}
 
         {% if site.linkedin %}
-        <a style="margin: 0 5px 0 0" href="{{ site.linkedin }}">
+        <a style="margin: 0 5px 0 0"{% unless site.linkedin == "disabled" %} href="{{ site.linkedin }}"{% endunless %}{% if site.linkedin == "disabled" %} class="disabled"{% endif %}>
           <i class="fab fa-linkedin"></i>
         </a>
         {% endif %}

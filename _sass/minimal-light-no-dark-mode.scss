@@ -516,3 +516,9 @@ footer {
   display:none;
   font-family: monospace;
 }
+
+/* Social icon whose config value is "disabled": visible but inert. */
+.social-icons a.disabled {
+  opacity: 0.35;
+  pointer-events: none;
+}

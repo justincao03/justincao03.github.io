@@ -8,6 +8,11 @@ Personal homepage, built with [minimal-light](https://github.com/yaoyao-liu/mini
 | File | Contents |
 | --- | --- |
 | `_config.yml` | name, position, affiliation, email, social links, SEO |
+
+Setting a social link (`cv_link`, `linkedin`, ...) to the literal value `disabled`
+keeps its icon in the sidebar but renders it greyed out and unclickable. Replace it
+with a real URL to switch the icon back on.
+
 | `index.md` | About Me / Research Interests / News |
 | `_data/publications.yml` | publication list |
 | `_includes/services.md` | reviewing and service record |

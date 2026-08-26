@@ -600,3 +600,27 @@ footer {
   opacity: 0.35;
   pointer-events: none;
 }
+
+/* Education entries: degree on the left, dates flush right and aligned. */
+.edu-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1.5em;
+}
+
+.edu-date {
+  white-space: nowrap;
+  font-size: 90%;
+  color: #595959;
+}
+
+@media (prefers-color-scheme: dark) {
+  .edu-date { color: #dadbdf; }
+}
+
+/* Too narrow to sit side by side: stack the date under the degree. */
+@media print, screen and (max-width: 480px) {
+  .edu-head { display: block; }
+  .edu-date { display: block; }
+}

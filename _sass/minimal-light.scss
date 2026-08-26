@@ -611,6 +611,12 @@ footer {
   justify-content: space-between;
   align-items: baseline;
   gap: 1.5em;
+  margin-bottom: 0.15em;
+}
+
+/* The degree is the entry's heading, so it outranks the bold detail lines below. */
+.edu-head strong {
+  font-size: 115%;
 }
 
 .edu-date {

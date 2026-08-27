@@ -31,7 +31,7 @@ google_scholar: https://scholar.google.com/citations?user=ueDtFr8AAAAJ&hl=en
 # Set a link to "disabled" to keep the icon visible but greyed out and unclickable.
 cv_link: disabled
 github_link: https://github.com/justincao03
-linkedin: disabled
+linkedin: https://www.linkedin.com/in/zhezhen-cao-4310ab30a/
 
 # Images (e.g., your profile picture and your website's favicon) 
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively. 

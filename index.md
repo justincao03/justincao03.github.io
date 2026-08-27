@@ -7,12 +7,12 @@ layout: homepage
 I am a Ph.D. student in Computer Science at North Carolina State University, advised by
 [Bowen Xu](https://www.bowenxu.me/). Before joining NC State I received my B.Eng. in Computer
 Science and Technology from the Southern University of Science and Technology (SUSTech), where
-I was advised by [Yepang Liu](https://yepangliu.github.io/). In 2024, I was a research intern at the
-University of Illinois Urbana-Champaign, supervised by
-[Lingming Zhang](https://lingming.cs.illinois.edu/).
+I was advised by [Yepang Liu](https://yepangliu.github.io/). I was also fortunate to work with
+[Lingming Zhang](https://lingming.cs.illinois.edu/) as a research intern at the University of
+Illinois Urbana-Champaign in 2024.
 
 My research is in software engineering, particularly large language models for software
-engineering. I am currently working on software security, especially software vulnerability detection.
+engineering. Software security is my current focus, and I work mainly on vulnerability detection.
 
 From high school through my undergraduate years, I was active in competitive programming as a
 contestant, organizer, and student coach.

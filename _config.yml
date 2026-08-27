@@ -41,6 +41,10 @@ avatar: ./assets/img/avatar.png
 # favicon: ./assets/img/favicon.png
 # favicon_dark: ./assets/img/favicon-dark.png
 
+# Visitor analytics (GoatCounter). Loaded only in production builds, so local previews
+# never reach the stats. Leave empty to turn analytics off.
+goatcounter: https://justincao03.goatcounter.com/count
+
 # Footnote
 # You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
 enable_footnote: true

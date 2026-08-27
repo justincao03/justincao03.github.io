@@ -26,6 +26,13 @@ There is no favicon: `favicon` / `favicon_dark` are commented out in `_config.ym
 layout emits no `<link rel="icon">` and browsers fall back to their own default tab icon.
 Uncomment those two keys (and add the 32x32 PNGs) to switch one back on.
 
+## Analytics
+
+GoatCounter, configured by the `goatcounter` key in `_config.yml`. The tag is emitted
+only when `jekyll.environment == "production"` — GitHub Pages builds that way, `jekyll
+serve` does not, so local previews never reach the stats. Dashboard:
+https://justincao03.goatcounter.com/
+
 | `assets/files/curriculum_vitae.pdf` | CV linked from the sidebar |
 
 ## Local preview

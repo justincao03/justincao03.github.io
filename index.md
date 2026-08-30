@@ -22,20 +22,20 @@ contestant, organizer, and student coach.
 <div class="entry-item">
   <div class="entry-head"><strong>Ph.D. in Computer Science</strong><span class="entry-date">Aug. 2025 – Present</span></div>
   North Carolina State University, Raleigh, NC, USA
-  <br>Advisor: <a href="https://www.bowenxu.me/">Bowen Xu</a>
+  <br>Advisor: Prof. <a href="https://www.bowenxu.me/">Bowen Xu</a>
 </div>
 
 <div class="entry-item">
   <div class="entry-head"><strong>B.Eng. in Computer Science and Technology</strong><span class="entry-date">Sep. 2021 – Jun. 2025</span></div>
   Southern University of Science and Technology (SUSTech), Shenzhen, China
   <br><strong>Honored Turing Class</strong>
-  <br>Advisor: <a href="https://yepangliu.github.io/">Yepang Liu</a>
+  <br>Advisor: Prof. <a href="https://yepangliu.github.io/">Yepang Liu</a>
 </div>
 
 ## News
 
 - **[Mar. 2026]** Our paper [AEGIS](https://arxiv.org/abs/2603.20637), on graph-guided reasoning for vulnerability detection, is out on arXiv.
-- **[Aug. 2025]** Joined North Carolina State University as a Ph.D. student, advised by [Bowen Xu](https://www.bowenxu.me/).
+- **[Aug. 2025]** Joined North Carolina State University as a Ph.D. student, advised by Prof. [Bowen Xu](https://www.bowenxu.me/).
 - **[Jun. 2025]** Received my B.Eng. in Computer Science and Technology from Southern University of Science and Technology.
 
 {% include_relative _includes/publications.md %}

@@ -5,10 +5,10 @@ layout: homepage
 ## About Me
 
 I am a Ph.D. student in Computer Science at North Carolina State University, advised by
-[Bowen Xu](https://www.bowenxu.me/). Before joining NC State I received my B.Eng. in Computer
+Prof. [Bowen Xu](https://www.bowenxu.me/). Before joining NC State I received my B.Eng. in Computer
 Science and Technology from the Southern University of Science and Technology (SUSTech), where
-I was advised by [Yepang Liu](https://yepangliu.github.io/). I was also fortunate to work with
-[Lingming Zhang](https://lingming.cs.illinois.edu/) as a research intern at the University of
+I was advised by Prof. [Yepang Liu](https://yepangliu.github.io/). I was also fortunate to work with
+Prof. [Lingming Zhang](https://lingming.cs.illinois.edu/) as a research intern at the University of
 Illinois Urbana-Champaign in 2024.
 
 My research is in software engineering, particularly large language models for software

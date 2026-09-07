@@ -24,6 +24,12 @@ defaults:
       path: "google0ec4170ddbeaa080.html"
     values:
       sitemap: false
+  # The CV is linked from the sidebar but kept out of search results: it is not
+  # submitted in the sitemap, and robots.txt tells crawlers not to fetch it.
+  - scope:
+      path: "assets/files/Zhezhen_Cao_CV.pdf"
+    values:
+      sitemap: false
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.

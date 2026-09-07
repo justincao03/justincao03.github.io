@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+# The CV is public but should not be crawled or indexed: it is reachable from the
+# sidebar for anyone who wants it, without its full text entering search results.
+Disallow: /assets/files/
+
 Sitemap: https://justincao03.github.io/sitemap.xml

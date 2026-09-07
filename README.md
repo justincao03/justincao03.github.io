@@ -23,6 +23,11 @@ of `index.md`.
 | `assets/img/avatar.png` | profile picture (256x256, rendered as a circle) |
 | `assets/files/Zhezhen_Cao_CV.pdf` | CV linked from the sidebar (`cv_link` in `_config.yml`) |
 
+The CV is deliberately kept out of search results: `_config.yml` excludes it from the
+sitemap and `robots.txt` disallows `/assets/files/`. It stays reachable from the sidebar
+for anyone who wants it — only crawlers are held back.
+
+
 There is no favicon: `favicon` / `favicon_dark` are commented out in `_config.yml`, so the
 layout emits no `<link rel="icon">` and browsers fall back to their own default tab icon.
 Uncomment those two keys (and add the 32x32 PNGs) to switch one back on.

@@ -21,6 +21,7 @@ The Services section is written but left out of the page: there is nothing to li
 yet. To bring it back, add `{% include_relative _includes/services.md %}` to the end
 of `index.md`.
 | `assets/img/avatar.png` | profile picture (256x256, rendered as a circle) |
+| `assets/files/Zhezhen_Cao_CV.pdf` | CV linked from the sidebar (`cv_link` in `_config.yml`) |
 
 There is no favicon: `favicon` / `favicon_dark` are commented out in `_config.yml`, so the
 layout emits no `<link rel="icon">` and browsers fall back to their own default tab icon.

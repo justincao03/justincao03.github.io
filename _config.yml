@@ -29,7 +29,7 @@ defaults:
 # If you don't need one of them, you may delete the corresponding line.
 google_scholar: https://scholar.google.com/citations?user=ueDtFr8AAAAJ&hl=en
 # Set a link to "disabled" to keep the icon visible but greyed out and unclickable.
-cv_link: disabled
+cv_link: ./assets/files/Zhezhen_Cao_CV.pdf
 github_link: https://github.com/justincao03
 linkedin: https://www.linkedin.com/in/zhezhen-cao-4310ab30a/
 

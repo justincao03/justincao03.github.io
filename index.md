@@ -34,6 +34,7 @@ contestant, organizer, and student coach.
 
 ## News
 
+- **[Nov. 2026]** Our paper [Preserve the Vulnerability, Break the Alert](https://arxiv.org/abs/2611.17123), on testing the robustness of CodeQL taint tracking with natural rewrites, is out on arXiv.
 - **[Mar. 2026]** Our paper [AEGIS](https://arxiv.org/abs/2603.20637), on graph-guided reasoning for vulnerability detection, is out on arXiv.
 - **[Aug. 2025]** Joined North Carolina State University as a Ph.D. student, advised by Prof. [Bowen Xu](https://www.bowenxu.me/).
 - **[Jul. 2025]** Received my B.Eng. in Computer Science and Technology from Southern University of Science and Technology.

@@ -1,9 +1,12 @@
 main:
 
-  - title: "Preserve the Vulnerability, Break the Alert: Bypassing CodeQL Taint Tracking with Natural Rewrites"
-    authors: <strong>Zhezhen Cao</strong>, Bowen Xu
-    conference_short: In Submission
-    conference: Under submission, 2026.
+  - title: "Preserve the Vulnerability, Break the Alert: Testing the Robustness of CodeQL Taint Tracking with Natural Rewrites"
+    authors: <strong>Zhezhen Cao</strong>, Weiyuan Ding, Bowen Xu
+    conference_short: arXiv
+    conference: arXiv preprint arXiv:2611.17123, 2026.
+    pdf: https://arxiv.org/pdf/2611.17123
+    page: https://arxiv.org/abs/2611.17123
+    bibtex: https://arxiv.org/bibtex/2611.17123
 
   - title: "AEGIS: From Clues to Verdicts — Graph-Guided Deep Vulnerability Reasoning via Dialectics and Meta-Auditing"
     authors: Sen Fang, Weiyuan Ding, <strong>Zhezhen Cao</strong>, Zhou Yang, Bowen Xu
